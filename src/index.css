@@ -1,0 +1,471 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+:root {
+    --h5-font-size: 2rem;
+    --h5-white-space: nowrap;
+}
+
+body {
+    margin: 8px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: rgb(233, 231, 231);
+    color: #222;
+}
+
+header,
+footer {
+    background-color: whitesmoke;
+    border-left: 5px solid rgb(33, 33, 255);
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px gray;
+}
+
+header {
+    min-height: 150px;
+    padding: 1px 16px 16px;
+}
+
+.header,
+.pee {
+    text-align: center;
+}
+
+.header {
+    margin-bottom: 8px;
+}
+
+.pee {
+    margin: 8px 0;
+}
+
+.tagline {
+    margin: 8px 0;
+    text-align: center;
+}
+
+.site-logo {
+    display: block;
+    width: 90px;
+    height: 90px;
+    margin: 8px auto;
+}
+
+.site-nav,
+.secondary-nav,
+.footer-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.secondary-nav {
+    align-items: center;
+    margin-top: 8px;
+    font-size: 0.9rem;
+}
+
+.secondary-nav span {
+    font-weight: 700;
+}
+
+a {
+    color: #155e75;
+    padding: 5px;
+}
+
+a:visited {
+    color: #155e75;
+}
+
+.main {
+    min-height: 300px;
+    margin: 20px;
+    max-width: 1120px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: whitesmoke;
+    box-shadow: 5px 5px 5px gray;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    text-align: center;
+}
+
+h5 {
+    margin: 16px 0;
+    font-size: var(--h5-font-size);
+    white-space: var(--h5-white-space);
+    text-align: center;
+}
+
+.card-grad {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.card-grad figure {
+    margin: 0;
+    padding: 12px;
+    border: 1px solid #b8c5c7;
+    border-radius: 8px;
+    /* White cards give the wildlife photographs and captions a clean background. */
+    background-color: white;
+}
+
+.card-grad img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.card-grad figcaption {
+    margin-top: 8px;
+    font-weight: 700;
+}
+
+form {
+    display: grid;
+    gap: 12px;
+    max-width: 720px;
+    margin: 20px auto;
+}
+
+form > label {
+    display: grid;
+    gap: 4px;
+    font-weight: 700;
+}
+
+form input:not([type="radio"]),
+form select,
+form textarea {
+    min-height: 40px;
+    padding: 8px;
+    border: 1px solid #52666b;
+    border-radius: 4px;
+    font: inherit;
+}
+
+form fieldset {
+    display: grid;
+    gap: 8px;
+    border: 1px solid #52666b;
+    border-radius: 4px;
+}
+
+form fieldset label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* These classes group dynamic form controls and match the generated profile to introduction.html. */
+#introduction-form {
+    max-width: 720px;
+}
+
+#introduction-form fieldset > label,
+#introduction-form fieldset.course-entry label {
+    display: grid;
+    gap: 4px;
+    align-items: stretch;
+}
+
+#introduction-form fieldset.course-entry {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 12px;
+}
+
+#introduction-form fieldset.course-entry .remove-course {
+    grid-column: 1 / -1;
+}
+
+#introduction-form textarea {
+    min-height: 72px;
+}
+
+#introduction-form .course-list {
+    display: grid;
+    gap: 12px;
+}
+
+.main .form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+#generated-output {
+    display: block;
+    min-width: 100%;
+    max-width: 100%;
+    min-height: 320px;
+    margin-top: 12px;
+    overflow-wrap: anywhere;
+    padding: 12px;
+    border: 1px solid #52666b;
+    border-radius: 4px;
+    white-space: pre-wrap;
+    font-family: Consolas, monospace;
+    resize: vertical;
+}
+
+#introduction-form #form-error,
+#introduction-form #course-message {
+    color: #8b0000;
+}
+
+.introduction-links {
+    margin: 16px 0;
+    line-height: 2;
+    text-align: center;
+}
+
+.intro-figure figcaption {
+    font-style: italic;
+}
+
+.intro-search {
+    display: grid;
+    gap: 6px;
+    max-width: 480px;
+    margin: 20px auto;
+    font-weight: 700;
+}
+
+.intro-search input {
+    min-height: 40px;
+    padding: 8px;
+    border: 1px solid #52666b;
+    border-radius: 4px;
+    font: inherit;
+}
+
+.intro-count {
+    text-align: center;
+    font-weight: 700;
+}
+
+.intro-roster {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 16px;
+}
+
+.intro-card {
+    min-width: 0;
+    padding: 16px;
+    border: 1px solid #b8c5c7;
+    border-radius: 8px;
+    /* White profile cards keep text and introduction photos clear against the page background. */
+    background-color: white;
+    box-shadow: 2px 2px 5px #aaa;
+}
+
+.intro-card h3 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.intro-card-image {
+    display: block;
+    width: min(100%, 220px);
+    max-height: 240px;
+    margin: 0 auto 12px;
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+.intro-mascot {
+    width: fit-content;
+    margin: 0 auto 12px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background-color: #e4f2f3;
+    color: #155e75;
+    font-weight: 700;
+}
+
+.intro-card blockquote {
+    margin: 16px 0;
+    padding: 8px 12px;
+    border-left: 3px solid #155e75;
+    text-align: left;
+}
+
+.intro-card blockquote p {
+    margin-top: 0;
+}
+
+.intro-courses {
+    padding-left: 20px;
+}
+
+.intro-updated {
+    display: block;
+    margin-top: 16px;
+    color: #555;
+    font-size: 0.9rem;
+}
+
+.main blockquote {
+    text-align: center;
+}
+
+button {
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 4px;
+    background-color: #155e75;
+    /* White button text maintains strong contrast against the teal background. */
+    color: white;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+section figure img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+caption {
+    padding: 12px;
+    font-weight: 700;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 10px;
+    border: 1px solid #52666b;
+    text-align: left;
+}
+
+/* These classes keep the picture-format and image-quality comparisons grouped and responsive. */
+.photo-format-links,
+.distorted-image-grad,
+.resolution-comparison-grad {
+    display: grid;
+    gap: 12px;
+    margin: 16px 0;
+}
+
+.photo-format-links {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.photo-format-links a {
+    display: block;
+    padding: 12px;
+    border: 1px solid #b8c5c7;
+    border-radius: 6px;
+    /* White link cards keep the format labels readable. */
+    background-color: white;
+}
+
+.distorted-image-grad,
+.resolution-comparison-grad {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.distorted-image-grad figure,
+.resolution-comparison-grad figure {
+    min-width: 0;
+    margin: 0;
+}
+
+.distorted-image-grad img {
+    max-width: 100%;
+    height: auto;
+}
+
+.resolution-comparison-grad img {
+    width: 100%;
+    height: auto;
+}
+
+.page-title {
+    position: absolute;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+.main li {
+    margin-bottom: 8px;
+}
+
+figure {
+    margin: 20px auto;
+    text-align: center;
+}
+
+.intro-image {
+    display: block;
+    width: min(20%, 240px);
+    min-width: 160px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px gray;
+}
+
+footer {
+    padding: 10px 16px 20px;
+    text-align: center;
+}
+
+.footer-title {
+    margin: 10px 0 16px;
+}
+
+@media (max-width: 600px) {
+    .main {
+        margin: 16px 4px;
+        padding: 16px;
+    }
+
+    .intro-image {
+        width: min(65%, 240px);
+    }
+
+    :root {
+        --h5-font-size: 1.4rem;
+        --h5-white-space: normal;
+    }
+
+    .card-grad {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #introduction-form fieldset.course-entry {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-format-links {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .distorted-image-grad,
+    .resolution-comparison-grad {
+        grid-template-columns: 1fr;
+    }
+}
